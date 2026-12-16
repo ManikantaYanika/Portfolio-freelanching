@@ -128,18 +128,18 @@ export const skills = [
   'Figma',
   'Git',
   'REST APIs',
-  'OpenAI APT',
+  'OpenAI API',
   'LLMs',
   'RAG',
   'AI Agents',
   'Lang Chain',
   'n8n',
-  'Lamg Graph',
+  'LangGraph',
   'Prompt Engineering',
-  'Gradito',
+  'Gradio',
   'Streamlit',
-  'Ai assited Development',
-  'Product Bulding',
+  'Ai assisted Development',
+  'Product Building',
   
 
 ];
@@ -174,14 +174,14 @@ export const experiences = [
   {
     title: 'Java Full Stack Intern',
     company: 'JSpiders Training and Development Center · Internship',
-    period: 'June 2024 – Dec 2024 | Bengaluru, Karnatka, India (On-site)',
+    period: 'June 2024 – Dec 2024 | Bengaluru, Karnataka, India (On-site)',
     description:
       'Completed comprehensive Java Full Stack Development training and hands-on projects..',
     achievements: [
       'Gained expertise in Core Java, JDBC, Servlets, JSP, and Hibernate',
       'Built end-to-end full stack web applications using Java, MySQL, and React.js',
       'Worked on CRUD-based project modules focusing on backend integration',
-      'trengthened debugging, database handling, and deployment skills',
+      'Strengthened debugging, database handling, and deployment skills',
     ],
   },
   {

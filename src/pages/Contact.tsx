@@ -54,7 +54,7 @@ const Contact = () => {
               <span className="num">01</span>
               <div>
                 <label htmlFor="contact-name">Your Name</label>
-                <input id="contact-name" name="name" type="text" autoComplete="name" required
+                <input id="contact-name" name="name" type="text" autoComplete="name" required maxLength={100}
                   placeholder="John Doe" value={formData.name} onChange={change} />
               </div>
             </div>
@@ -62,7 +62,7 @@ const Contact = () => {
               <span className="num">02</span>
               <div>
                 <label htmlFor="contact-email">Your Email</label>
-                <input id="contact-email" name="email" type="email" autoComplete="email" required
+                <input id="contact-email" name="email" type="email" autoComplete="email" required maxLength={254}
                   placeholder="john@doe.com" value={formData.email} onChange={change} />
               </div>
             </div>
@@ -70,7 +70,7 @@ const Contact = () => {
               <span className="num">03</span>
               <div>
                 <label htmlFor="contact-message">Your Message</label>
-                <textarea id="contact-message" name="message" rows={6} required
+                <textarea id="contact-message" name="message" rows={6} required maxLength={5000}
                   placeholder="Hello Manikanta, can you help me with ..." value={formData.message} onChange={change} />
               </div>
             </div>
