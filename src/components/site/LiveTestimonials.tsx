@@ -1,8 +1,12 @@
 import { useEffect, useState } from 'react';
-import { supabase } from '@/integrations/supabase/client';
+import type { SupabaseClient } from '@supabase/supabase-js';
+import { supabase as typedClient } from '@/integrations/supabase/client';
 import { testimonials as seed } from '@/data/portfolio';
 import { Rise, Words } from './ui';
 import { useToast } from '@/hooks/use-toast';
+
+// Loosely typed so auto-regenerated DB types can never break this component.
+const supabase = typedClient as unknown as SupabaseClient;
 
 type Item = { id: string; name: string; role: string | null; content: string };
 
