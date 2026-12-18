@@ -1,3 +1,5 @@
+import profilePhoto from '@/assets/manikanta-portfolio-preview.jpeg.asset.json';
+
 export type Project = {
   id: number;
   title: string;
@@ -198,7 +200,7 @@ export const profile = {
   displayName: 'Manikanta Yanika',
   role: 'AI Product Builder & LLM Systems Developer',
   tagline: 'Building and scaling AI-powered products using LLMs, RAG, and AI agents — integrating modern AI tools, workflow automation (n8n), and vibe coding to rapidly ship real-world solutions.',
-  photo: '/hero-profile.jpg',
+  photo: profilePhoto.url,
   email: 'yanikamanikanta24@gmail.com',
 };
 
