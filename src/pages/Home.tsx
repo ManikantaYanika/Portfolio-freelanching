@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import {
   motion, useAnimationFrame, useMotionValue, useReducedMotion, useScroll, useTransform,
 } from 'framer-motion';
-import { profile, projects } from '@/data/portfolio';
+import { profile, projects, testimonials } from '@/data/portfolio';
 import { useTransitionNav } from '@/components/site/Transition';
 import { ProjectRows, ProjectTiles } from '@/components/site/ProjectViews';
 import { Btn, Rise, Words } from '@/components/site/ui';
@@ -94,6 +94,21 @@ const Home = () => {
         <ProjectTiles items={projects.slice(0, 4)} className="tiles-only" />
         <div className="center">
           <Btn to="/work">More work<sup className="count">{projects.length}</sup></Btn>
+        </div>
+      </section>
+
+      <section className="wrap" style={{ paddingBottom: 'var(--section)' }}>
+        <h2 className="h2"><Words text="Testimonials" /></h2>
+        <div className="quotes">
+          {testimonials.map((t, i) => (
+            <Rise key={t.name} delay={i * 0.1} className="quote">
+              <p className="h3">"{t.content}"</p>
+              <div>
+                <p>{t.name}</p>
+                <p className="label" style={{ marginTop: '0.5em' }}>{t.role}</p>
+              </div>
+            </Rise>
+          ))}
         </div>
       </section>
     </>

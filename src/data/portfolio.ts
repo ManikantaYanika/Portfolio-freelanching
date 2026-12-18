@@ -74,6 +74,18 @@ export const projects: Project[] = [
       'https://plus.unsplash.com/premium_photo-1725907643560-8d2dc0124337?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QW4lMjBBSS1wb3dlcmVkJTIwYXNzaXN0YW50JTIwZm9yJTIwcmVhbC10aW1lJTIwaW50ZXJhY3Rpb24lMkMlMjB0YXNrJTIwYXV0b21hdGlvbiUyQyUyMGFuZCUyMGludGVsbGlnZW50JTIwcXVlcnklMjBoYW5kbGluZy4lMjBvbiUyMHRoaXMlMjBhcHAlMjBkZXNpZ24lMjBhJTIwb25lJTIwb3V0bGV0fGVufDB8fDB8fHww',
     live: 'https://maniassist.netlify.app',
   },
+  {
+    id: 6,
+    title: 'Teaday — Learn • Tune • Deploy',
+    year: '2025',
+    description:
+      'A web-based learning platform for learners of all levels, with personalised learning paths, interactive lessons, real-time progress tracking and secure payment integration. Built with modern full-stack technologies for a smooth UI/UX for both students and instructors.',
+    tags: ['React', 'Node.js', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'Stripe', 'Vercel / Netlify'],
+    image:
+      'https://images.unsplash.com/photo-1758876016923-c4e2f72983bd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI3fHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500',
+    github: 'https://github.com/ManikantaYanika/learn-tune-deploy',
+    live: 'https://learn-tune-deploy.lovable.app',
+  },
 ];
 
 export const skills = [
