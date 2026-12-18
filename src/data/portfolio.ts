@@ -13,105 +13,66 @@ export type Project = {
 
 
 export const projects: Project[] = [
-
   {
     id: 0,
-    title: 'brsrnext — AI Product Platform',
+    title: 'BRSRNext — ESG & BRSR Compliance Platform',
     year: '2026',
     description:
-      'An AI-powered platform designed to build and automate real-world workflows using LLMs, RAG, and agent-based systemss, Built end-to-end using React, Supabase, and LLM systems,Implemented RAG pipelines, LangChain, LangGraph, and autonomous agents,Enables intelligent automation and scalable product workflows,Designed for rapid product development from idea to deployment,',
-    tags: ['React','python','supabase','Agents','LLm','RAG','vibe coding'],
-    image:'https://media.istockphoto.com/id/1410400348/photo/the-hand-holds-a-neon-icon-on-the-theme-of-eco-eco-friendly-concept-3d-render.jpg?s=2048x2048&w=is&k=20&c=sxZiLsSZ7bXZXU93xEWcYI4hzZFCvhJW5CvvGU9IpHo=',
-    live : 'https://brsrnext.com',
-
+      'An enterprise platform for SEBI BRSR and ESG reporting. It takes a company from data collection to evidence, audit and filing on one governed data core. Seven connected modules cover the Question Bank, Data Collection, Evidence, Audit, Reporting and Analytics, with BRSR, XBRL and PDF output. It is built multi-tenant, with four-layer tenant isolation, role-based access and audit trails behind every figure.',
+    tags: ['React', 'Supabase', 'PostgreSQL', 'BRSR', 'XBRL', 'Multi-tenant', 'AI Product Building'],
+    image: '/projects/brsrnextgen.jpg',
+    live: 'https://brsrnextgen.com',
   },
   {
-    id :1,
-    title : '⚡ Consysto — AI Workflow & Habit System',
+    id: 1,
+    title: 'RevifyEarth — ESG Reporting & Sustainability Communication',
     year: '2026',
     description:
-      'A productivity-focused AI platform for habit tracking, daily check-ins, and workflow automation.',
-    tags : ['Supabase','LLMS','react','python','vibe coding'],
-    image:
-      'https://plus.unsplash.com/premium_photo-1684356819140-e82e7446b600?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fCVFMiU5QSVBMSUyMENvbnN5c3RvJTIwJUUyJTgwJTk0JTIwQUklMjBXb3JrZmxvdyUyMCUyNiUyMEhhYml0JTIwU3lzdGVtJTIwYmFzZWQlMjBvbiUyMHRoaXMlMjBhcHAlMjBkZXNpZ24lMjBhJTIwb25lJTIwb3V0bGV0fGVufDB8fDB8fHww',
-    live : 'https://consysto.netlify.app',
-
+      'The website for Revify Private Limited\u2019s sustainability communication practice. It presents sustainability reports, report webpages and full ESG branding programs as one connected story, with solution, service and resource pages and a built-in AI assistant. The design is editorial and image-led, so complex ESG content is easy to read.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'UI/UX', 'AI Assistant', 'Figma'],
+    image: '/projects/revifyearth.jpg',
+    live: 'https://revifyearth.com',
   },
   {
-    id:2,
-    title : '🤖 ManiAssist — AI Assistant Platform',
+    id: 2,
+    title: 'Sagility — ESG Report FY2024–25',
+    year: '2025',
+    description:
+      'An interactive web edition of Sagility\u2019s FY2024–25 sustainability report, built as a responsive site instead of a static PDF. It has dedicated Environment, Social and Governance sections, the company\u2019s approach and key figures, a downloadable report and an ESG AI Copilot that answers questions about the report.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'LLMs', 'RAG', 'Netlify'],
+    image: '/projects/sagility-esg.jpg',
+    live: 'https://sagility-esg.netlify.app/',
+  },
+  {
+    id: 3,
+    title: 'QHeartNet — Quantum CNN for Heart Failure',
+    year: '2026',
+    description:
+      'A final-year research platform that predicts heart-failure survival from eleven routine admission measurements. Cuckoo Search picks which clinical features become qubits, a compact hybrid quantum CNN learns from them, and every result is compared against classical models under the same leakage-free, stratified 5-fold cross-validation on the 299-patient UCI dataset. Users get a private history of their runs.',
+    tags: ['Python', 'Quantum ML', 'CNN', 'Cuckoo Search', 'Supabase', 'React'],
+    image: '/projects/qheartnet.jpg',
+    live: 'https://qheartnet.vercel.app/',
+  },
+  {
+    id: 4,
+    title: 'ContextGuard — Context-Aware Access Control',
+    year: '2026',
+    description:
+      'An academic demo of secure file sharing that keeps checking access. Each request is weighed on who is asking, from where, on which device and how they have behaved. The system then allows it, asks for a code, or blocks it, and records why. Files are encrypted with AES-256-GCM using per-file keys, passwords are hashed with Argon2, and it supports authenticator codes, role and attribute checks and an append-only audit log.',
+    tags: ['React', 'Python', 'Supabase', 'AES-256-GCM', 'Argon2', 'RBAC / ABAC', 'Security'],
+    image: '/projects/contextguard.jpg',
+    live: 'https://contextguard-abc.vercel.app/',
+  },
+  {
+    id: 5,
+    title: '🤖 ManiAssist — AI Assistant Platform',
     year: '2026',
     description:
       'An AI-powered assistant for real-time interaction, task automation, and intelligent query handling.',
     tags: ['React', 'AI', 'automation', 'assistant', 'Supabase', 'UX'],
-    image :
+    image:
       'https://plus.unsplash.com/premium_photo-1725907643560-8d2dc0124337?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QW4lMjBBSS1wb3dlcmVkJTIwYXNzaXN0YW50JTIwZm9yJTIwcmVhbC10aW1lJTIwaW50ZXJhY3Rpb24lMkMlMjB0YXNrJTIwYXV0b21hdGlvbiUyQyUyMGFuZCUyMGludGVsbGlnZW50JTIwcXVlcnklMjBoYW5kbGluZy4lMjBvbiUyMHRoaXMlMjBhcHAlMjBkZXNpZ24lMjBhJTIwb25lJTIwb3V0bGV0fGVufDB8fDB8fHww',
     live: 'https://maniassist.netlify.app',
-
-  },
-  {
-    id: 3,
-    title: 'Ecommerce Development & Web Solutions',
-    year: '2025',
-    description:
-      'Specializing in building efficient and scalable eCommerce platforms. Focused on delivering seamless online shopping experiences with modern, user-friendly designs..',
-    tags: ['React', 'Node.js', 'Supabase', 'Tailwand CSS', 'PostgreSQL', 'Stripe'],
-    image:
-      'https://media.istockphoto.com/id/2219589773/photo/a-tanker-truck-drives-along-a-highway-outside-the-city.jpg?s=2048x2048&w=is&k=20&c=TNiJLRKl_7GTzzffUkJGzoYilEpONl4hMCcCEA0Yuy0=',
-    github: 'https://github.com/ManikantaYanika/aqua-tank-connect',
-    live: 'https://aqua-tank-connect.lovable.app/',
-  },
-  {
-    id: 4,
-    title: 'SmartCommerce — Modern Web Store Solution',
-    year: '2025',
-    description:
-      'A cloud-based e-commerce solution enabling businesses to launch and scale online stores effortlessly with real-time analytics, modern UI, and integrated payment systems.',
-    tags: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase'],
-    image:
-      'https://images.unsplash.com/photo-1644416250692-2596ef185bc5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1332',
-    github: 'https://github.com/KailashNathh/Teaday-Websitr',
-    live: 'https://glistening-tanuki-03ed3d.netlify.app',
-  },
-  {
-    id: 5,
-    title: '“Teaday”',
-    year: '2025',
-    description:
-      '"Designed to empower learners of all levels, Learn • Tune • Deploy is a web-based learning platform that offers personalised learning paths, interactive lessons, real-time progress tracking, and secure payment integration. Built with modern full-stack technologies to scale effortlessly and deliver a smooth UI/UX for both students and instructors.".',
-    tags: [
-      'React',
-      'Node.js',
-      'supabase',
-      'PostgresSQl',
-      'Tailwand CSs',
-      'Stripe (for payments)',
-      'Vercel/Netlify (for deployment)',
-    ],
-    image:
-      'https://images.unsplash.com/photo-1758876016923-c4e2f72983bd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI3fHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=500',
-    github: 'https://github.com/ManikantaYanika/learn-tune-deploy',
-    live: 'https://learn-tune-deploy.lovable.app',
-  },
-  {
-    id: 6,
-    title: 'Mobile Adventure Game UI (On-the-Go)',
-    year: '2024',
-    description:
-      'Dive into a neon-soaked cityscape where you become the BeastRunner. Equipped with glowing gadgets, you streak through towering skyscrapers, dodge laser fences and outsmart security drones. Your mission? Recover the stolen energy cores and ignite the city’s pulse again. With slick animations, reactive HUD, and immersive sound design, every run feels electric',
-    tags: [
-      'React',
-      'Node.js',
-      'supabase',
-      'PostgresSQl',
-      'Tailwand CSs',
-      'Stripe (for payments)',
-      'Maps',
-      'Vercel/lovable (for deployment)',
-    ],
-    image:
-      'https://media.istockphoto.com/id/1142340485/photo/automatic-electric-car-traffic-jam-in-china.jpg?s=1024x1024&w=is&k=20&c=HlcYtydj29_QgrdICywn8TxXgRo3n1anvykGkFeMulY=',
-    live: 'https://beastdrive-glow-ui-kit.lovable.app',
   },
 ];
 
@@ -243,5 +204,5 @@ export const socials = [
   { label: 'Instagram', href: 'https://instagram.com/work_with_mani_' },
 ];
 
-const aiIds = [0, 1, 2];
+const aiIds = [3, 5];
 export const categoryOf = (p: Project) => (aiIds.includes(p.id) ? 'AI' : 'Web');
