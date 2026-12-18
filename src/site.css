@@ -95,7 +95,7 @@ body {
 .btn-dark { background: var(--dark); color: #fff; }
 .btn.is-active { background: var(--dark); color: #fff; }
 .btn:disabled { opacity: 0.6; cursor: wait; }
-.btn:hover, .btn:focus-visible { color: #fff; border-color: transparent; }
+.btn.is-hot, .btn:focus-visible { color: #fff; border-color: transparent; }
 .btn-fill {
   position: absolute;
   inset: -50% -25%;
@@ -173,7 +173,7 @@ body {
   visibility: visible;
   transition: transform 0.4s cubic-bezier(0.34, 1.5, 0.64, 1), background 0.3s;
 }
-.burger.open, .burger:hover { background: var(--blue); }
+.burger.open, .burger:hover, .burger:active { background: var(--blue); }
 .burger span {
   grid-area: 1 / 1;
   width: 38%;
@@ -224,7 +224,7 @@ body {
   transform: scale(0);
   transition: transform 0.4s var(--ease);
 }
-.drawer-link:hover::before, .drawer-link[aria-current='page']::before { transform: scale(1); }
+.drawer-link:hover::before, .drawer-link:active::before, .drawer-link[aria-current='page']::before { transform: scale(1); }
 .drawer-socials { display: flex; flex-wrap: wrap; gap: 0 0.5em; margin-left: -1em; }
 
 /* curtain / loader */
@@ -282,13 +282,15 @@ body {
   align-items: flex-end;
 }
 .hero-photo img {
-  height: 92%;
-  width: min(100%, 62em);
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: 50% 15%;
+  object-position: 50% 20%;
   filter: grayscale(1) contrast(1.04);
-  -webkit-mask-image: radial-gradient(ellipse 62% 78% at 50% 58%, #000 52%, transparent 100%);
-  mask-image: radial-gradient(ellipse 62% 78% at 50% 58%, #000 52%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 50% 72% at 50% 52%, #000 50%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 72% at 50% 52%, #000 50%, transparent 100%);
 }
 .hero-tag {
   position: absolute;
@@ -546,7 +548,7 @@ a.btn { text-decoration: none; }
 
 @media (max-width: 720px) {
   .hero { height: 108svh; min-height: 36em; }
-  .hero-photo img { height: 80%; width: 135%; max-width: none; }
+  .hero-photo img { height: 78%; width: 140%; max-width: none; aspect-ratio: auto; object-position: 50% 18%; }
   .hero-tag { top: 16%; padding: 0.4em; gap: 0; }
   .hero-tag .txt { display: none; }
   .globe { width: 3.6em; height: 3.6em; }

@@ -1,4 +1,4 @@
-import { useRef, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import { motion, useAnimate, useMotionValue, useSpring } from 'framer-motion';
 import { TLink } from './Transition';
 
@@ -52,16 +52,20 @@ export const Btn = ({
 }: BtnProps) => {
   const [scope, animate] = useAnimate<HTMLSpanElement>();
   const ease = [0.65, 0, 0.35, 1] as const;
-  const enter = (e: React.PointerEvent) => {
-    if (e.pointerType !== 'mouse' || !scope.current) return;
-    animate(scope.current, { y: ['76%', '0%'] }, { duration: 0.6, ease });
+  const [hot, setHot] = useState(false);
+  // Works for mouse, touch and pen: on phones the fill plays while the finger is down.
+  const enter = () => {
+    if (!scope.current) return;
+    setHot(true);
+    animate(scope.current, { y: ['76%', '0%'] }, { duration: 0.5, ease });
   };
-  const leave = (e: React.PointerEvent) => {
-    if (e.pointerType !== 'mouse' || !scope.current) return;
-    animate(scope.current, { y: '-110%' }, { duration: 0.6, ease });
+  const leave = () => {
+    if (!scope.current) return;
+    setHot(false);
+    animate(scope.current, { y: '-110%' }, { duration: 0.5, ease });
   };
 
-  const cls = ['btn', `btn-${variant}`, tone && `btn-${tone}`, active && 'is-active']
+  const cls = ['btn', `btn-${variant}`, tone && `btn-${tone}`, active && 'is-active', hot && 'is-hot']
     .filter(Boolean)
     .join(' ');
   const inner = (
@@ -70,7 +74,7 @@ export const Btn = ({
       {children}
     </>
   );
-  const common = { className: cls, onPointerEnter: enter, onPointerLeave: leave, 'aria-label': label };
+  const common = { className: cls, onPointerEnter: enter, onPointerLeave: leave, onPointerCancel: leave, 'aria-label': label };
 
   return (
     <Magnetic strength={variant === 'round' ? 70 : 22}>
