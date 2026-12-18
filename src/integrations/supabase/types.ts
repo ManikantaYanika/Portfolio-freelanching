@@ -14,12 +14,7 @@ export type Database = {
   }
   public: {
     Tables: {
-      testimonials: {
-        Row: { id: string; name: string; role: string | null; content: string; approved: boolean; created_at: string }
-        Insert: { id?: string; name: string; role?: string | null; content: string; approved?: boolean; created_at?: string }
-        Update: { id?: string; name?: string; role?: string | null; content?: string; approved?: boolean; created_at?: string }
-        Relationships: []
-      }
+      [_ in never]: never
     }
     Views: {
       [_ in never]: never
