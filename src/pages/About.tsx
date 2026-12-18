@@ -1,5 +1,6 @@
-import { about, experiences, profile, skills, stats, testimonials } from '@/data/portfolio';
+import { about, experiences, profile, skills, stats } from '@/data/portfolio';
 import { Btn, Rise, Words } from '@/components/site/ui';
+import LiveTestimonials from '@/components/site/LiveTestimonials';
 
 const About = () => (
   <>
@@ -55,20 +56,7 @@ const About = () => (
       ))}
     </section>
 
-    <section className="wrap" style={{ paddingBottom: 'var(--section)' }}>
-      <h2 className="h2"><Words text="Testimonials" /></h2>
-      <div className="quotes">
-        {testimonials.map((t, i) => (
-          <Rise key={t.name} delay={i * 0.1} className="quote">
-            <p className="h3">"{t.content}"</p>
-            <div>
-              <p>{t.name}</p>
-              <p className="label" style={{ marginTop: '0.5em' }}>{t.role}</p>
-            </div>
-          </Rise>
-        ))}
-      </div>
-    </section>
+      <LiveTestimonials />
   </>
 );
 
