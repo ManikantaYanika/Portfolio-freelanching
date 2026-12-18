@@ -1,12 +1,16 @@
 import { useEffect, useState } from 'react';
-import type { SupabaseClient } from '@supabase/supabase-js';
-import { supabase as typedClient } from '@/integrations/supabase/client';
+import { createClient } from '@supabase/supabase-js';
 import { testimonials as seed } from '@/data/portfolio';
 import { Rise, Words } from './ui';
 import { useToast } from '@/hooks/use-toast';
 
-// Loosely typed so auto-regenerated DB types can never break this component.
-const supabase = typedClient as unknown as SupabaseClient;
+// Testimonials live in their own Supabase project (the anon key is public by design; access is limited by RLS).
+const supabase = createClient(
+  import.meta.env.VITE_TESTIMONIALS_SUPABASE_URL || 'https://psotamyycllacudzmpvt.supabase.co',
+  import.meta.env.VITE_TESTIMONIALS_SUPABASE_KEY || 'sb_publishable_fRtE9bt9j678sKgiTS4uJw_Sm53BrP7',
+  { auth: { persistSession: false, autoRefreshToken: false } },
+);
+const TABLE = 'portfolio_testimonials';
 
 type Item = { id: string; name: string; role: string | null; content: string };
 
@@ -25,7 +29,7 @@ const LiveTestimonials = () => {
       setLive((prev) => (prev.some((p) => p.id === row.id) ? prev : [row, ...prev]));
 
     supabase
-      .from('testimonials')
+      .from(TABLE)
       .select('id,name,role,content')
       .order('created_at', { ascending: false })
       .limit(50)
@@ -35,7 +39,7 @@ const LiveTestimonials = () => {
 
     const channel = supabase
       .channel('testimonials-live')
-      .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'testimonials' }, (payload) => {
+      .on('postgres_changes', { event: 'INSERT', schema: 'public', table: TABLE }, (payload) => {
         const r = payload.new as Item & { approved?: boolean };
         if (r.approved !== false) add({ id: r.id, name: r.name, role: r.role, content: r.content });
       })
@@ -62,7 +66,7 @@ const LiveTestimonials = () => {
     } catch { /* storage unavailable */ }
 
     setSending(true);
-    const { error } = await supabase.from('testimonials').insert({
+    const { error } = await supabase.from(TABLE).insert({
       name: form.name.trim(),
       role: form.role.trim() || null,
       content: form.content.trim(),
